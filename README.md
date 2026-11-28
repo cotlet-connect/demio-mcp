@@ -113,6 +113,78 @@ python3 demio_agent.py tools     # list Cotlet.dev tools
 python3 demio_agent.py serve     # start the stdio MCP server (same as no argument)
 ```
 
+## What you can ask your AI to do in Demio
+
+These are real jobs Demio users asked about. Cotlet lets ChatGPT, Claude or any MCP client do them in your own signed-in Demio account.
+
+### Follow-ups and replays
+
+#### Can ChatGPT or Claude follow up with my Demio webinar attendees and no-shows?
+
+Yes. With Cotlet, ChatGPT or Claude reads the Activity section of your last event in your signed-in Demio account, lists who attended and who missed it, and drafts one follow-up for each group with the replay link. Nothing is sent until you say yes.
+
+Ask your agent: "From my last Demio webinar, list who attended and who registered but did not show, and draft one follow-up email for each group with the replay link. Send nothing yet."
+
+As an API endpoint: Yes. Do the check once with your agent in Cotlet and save it as an endpoint that returns attended and missed registrants, then call it after each webinar from n8n, Make or Zapier.
+
+#### How can ChatGPT or Claude send the replay in Demio when automatic follow-up was off?
+
+Yes. With Cotlet, your agent opens the last event in your signed-in Demio account, reads the registrants and the replay link on the Recordings screen, and prepares the replay email for everyone who registered. Nothing is sent until you say yes.
+
+Ask your agent: "Export the registrants of my last Demio event, copy its replay link and prepare the replay email for everyone who registered. Send nothing yet."
+
+### Registrants and sales
+
+#### How can I get everyone who registered for my Demio webinars into a CRM or a sheet?
+
+Yes. Demio exports registrants and attendees event by event from each Activity section. With Cotlet, your agent reads this month's events and fills one Google Sheet with name, email, date registered and whether they attended. Nothing changes in Demio.
+
+Ask your agent: "Put everyone who registered for this month's Demio webinars in a sheet with name, email, date registered and whether they attended."
+
+As an API endpoint: Yes. Do the read once with your agent in Cotlet and save it as an endpoint that returns this month's registrants with attendance, then call it weekly from n8n, Make or Zapier to fill your sheet or CRM.
+
+#### How can ChatGPT or Claude register people from a list for my next Demio webinar?
+
+Yes. With Cotlet, your agent opens the Registrants tab of your next event in Demio, shows you who is already registered, then adds the people from your sheet one by one. Nothing is added until you say yes.
+
+Ask your agent: "Register the people from this sheet for my next Demio webinar and show me the list of who is already registered before you add anyone."
+
+As an API endpoint: Yes. Save the registration step as an endpoint in Cotlet that takes a name and an email, then call it from n8n, Make or Zapier for each new row in your sheet.
+
+#### How can ChatGPT or Claude track which sales came from my Demio webinars?
+
+Partly. Demio shows who registered and who attended, but it does not know who bought. With Cotlet, your agent matches this month's registrants and attendees with the buyers in your sheet or payment tool and counts who bought after attending.
+
+Ask your agent: "Match this month's Demio webinar registrants and attendees with the buyers in my sheet and tell me how many bought after attending."
+
+As an API endpoint: Yes. Save the registrant and attendance read as an endpoint in Cotlet, then call it from n8n, Make or Zapier and match the emails against your buyers list.
+
+### Numbers and results
+
+#### How can ChatGPT or Claude give me my Demio webinar numbers every week or month?
+
+Yes. With Cotlet, your agent reads the Insights and Activity screens of each event in your signed-in Demio account and gives you registrations, show-up rate, time in the room and replay views, this month next to last month. Nothing changes in Demio.
+
+Ask your agent: "Give me registrations, show-up rate, average time in the room and replay views for my Demio webinars this month, compared with last month."
+
+As an API endpoint: Yes. Save the numbers as an endpoint in Cotlet and call it on the first of each month from n8n, Make or Zapier to send the table to your inbox or sheet.
+
+#### How can ChatGPT or Claude summarize the poll and offer results from my Demio webinars?
+
+Yes. Demio's Zapier app cannot send CTA or resource click data, but the Insights screen of each event shows it. With Cotlet, your agent reads your last three events, ranks the polls, handouts and featured actions by clicks and summarizes the poll answers.
+
+Ask your agent: "Which polls, handouts and featured actions got the most clicks in my last three Demio webinars? Summarize the poll answers."
+
+As an API endpoint: Yes. Save the Insights read as an endpoint in Cotlet and call it after each webinar from n8n, Make or a script to get the ranked list.
+
+#### How can ChatGPT or Claude warn me about low registrations before a Demio event?
+
+Yes. With Cotlet, your agent reads the events list and the Registrants tab in your signed-in Demio account, shows each upcoming webinar with its registrations and days left, and flags the ones under your usual number. Nothing changes in Demio.
+
+Ask your agent: "For each upcoming Demio webinar, show how many people registered and how many days are left, and flag the ones under my usual number."
+
+As an API endpoint: Yes. Save the upcoming webinar counts as an endpoint in Cotlet and call it every morning from n8n, Make or Zapier to post flagged events to Slack or email.
+
 ## Questions from Demio users
 
 **Does Demio have an API?**
