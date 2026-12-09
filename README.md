@@ -153,7 +153,7 @@ As an API endpoint: Yes. Save the registration step as an endpoint in Cotlet tha
 
 #### How can ChatGPT or Claude track which sales came from my Demio webinars?
 
-Partly. Demio shows who registered and who attended, but it does not know who bought. With Cotlet, your agent matches this month's registrants and attendees with the buyers in your sheet or payment tool and counts who bought after attending.
+Yes. Demio shows who registered and who attended, but it does not know who bought. With Cotlet, your agent matches this month's registrants and attendees with the buyers in your sheet or payment tool, signed in in the same browser, and counts who bought after attending. An automation can redo it every month.
 
 Ask your agent: "Match this month's Demio webinar registrants and attendees with the buyers in my sheet and tell me how many bought after attending."
 
